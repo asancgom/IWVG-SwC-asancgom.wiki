@@ -10,5 +10,4 @@
 + DecimalCollection, maneja una colección de valores decimales de tipo double
 + Fraction, maneja fracciones matemáticas
 
-## [Información sobre las mejoras]()
-
+## [Información sobre las mejoras](https://github.com/asancgom/IWVG-SwC-asancgom/wiki/Información-sobre-las-mejoras)
